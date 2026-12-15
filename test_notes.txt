@@ -1,0 +1,5 @@
+Some useful commands 
+whoami
+hostname
+who
+ifconfig
